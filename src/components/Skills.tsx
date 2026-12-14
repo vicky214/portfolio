@@ -8,6 +8,9 @@ import {
   Cloud,
   Layout,
   Cpu,
+  Workflow,
+  Shield,
+  Sparkles,
 } from "lucide-react";
 import { motion } from "framer-motion";
 
@@ -19,10 +22,16 @@ export default function Skills() {
     switch (iconName) {
       case "Server":
         return <Server className="w-5 h-5 text-cyan-400" />;
+      case "Workflow":
+        return <Workflow className="w-5 h-5 text-sky-400" />;
       case "Database":
         return <Database className="w-5 h-5 text-indigo-400" />;
       case "Cloud":
-        return <Cloud className="w-5 h-5 text-sky-400" />;
+        return <Cloud className="w-5 h-5 text-blue-400" />;
+      case "Shield":
+        return <Shield className="w-5 h-5 text-emerald-400" />;
+      case "Sparkles":
+        return <Sparkles className="w-5 h-5 text-purple-400" />;
       case "Layout":
         return <Layout className="w-5 h-5 text-purple-400" />;
       default:

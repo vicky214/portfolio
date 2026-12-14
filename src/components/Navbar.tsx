@@ -22,7 +22,6 @@ export default function Navbar() {
     { label: "Projects", href: "#projects" },
     { label: "Case Study", href: "#case-study" },
     { label: "Skills", href: "#skills" },
-    { label: "Contact", href: "#contact" },
   ];
 
   return (
@@ -49,7 +48,7 @@ export default function Navbar() {
                 <span className="text-cyan-400">.dev</span>
               </span>
               <span className="hidden sm:block text-[11px] font-mono text-slate-400 -mt-1 tracking-wider">
-                System Architect
+                Senior Eng &amp; Team Lead
               </span>
             </div>
           </a>
@@ -69,11 +68,11 @@ export default function Navbar() {
           <div className="hidden lg:flex items-center gap-4">
             <div className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-950/40 border border-emerald-500/30 text-emerald-400 text-xs font-mono">
               <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-              <span>Available for Lead Roles</span>
+              <span>Immediate Joiner • Lead Roles</span>
             </div>
 
             <a
-              href="#contact"
+              href={`mailto:${PORTFOLIO_DATA.personal.email}`}
               className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-semibold uppercase tracking-wider text-black bg-gradient-to-r from-cyan-400 to-indigo-400 hover:from-cyan-300 hover:to-indigo-300 rounded-lg shadow-sm hover:shadow-cyan-500/25 transition-all"
             >
               <span>Connect</span>
@@ -111,7 +110,7 @@ export default function Navbar() {
           ))}
           <div className="pt-2">
             <a
-              href="#contact"
+              href={`mailto:${PORTFOLIO_DATA.personal.email}`}
               onClick={() => setMobileMenuOpen(false)}
               className="w-full flex items-center justify-center gap-1.5 px-4 py-2.5 text-sm font-semibold text-black bg-gradient-to-r from-cyan-400 to-indigo-400 rounded-lg"
             >

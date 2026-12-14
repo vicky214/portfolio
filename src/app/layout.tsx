@@ -2,22 +2,28 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Vicky Kumar | Senior Software Engineer & Distributed Systems Architect",
+  title: "Vicky Kumar | Senior Software Engineer & Team Lead (6+ Years)",
   description:
-    "Senior Software Engineer & Team Lead with 5+ years of experience in distributed systems, real-time concurrency (50k+ CCU), FinTech microservices, and modern web architectures.",
+    "Senior Software Engineer & Team Lead with 6+ years of experience architecting distributed systems, scaling real-time platforms (20k+ CCU), leading FinTech microservices pods, and building AI/RAG workflows.",
   keywords: [
     "Vicky Kumar",
     "Senior Software Engineer",
-    "Distributed Systems Architect",
     "Team Lead",
-    "Full Stack Engineer",
+    "Pod Lead",
+    "Distributed Systems",
     "Microservices",
     "Node.js",
-    "Nest.js",
+    "NestJS",
     "TypeScript",
+    "React.js",
     "Next.js",
+    "Apache Kafka",
+    "RabbitMQ",
+    "AWS",
+    "Redis",
     "Socket.IO",
-    "System Design",
+    "RAG",
+    "Multi-Agent Systems",
   ],
   authors: [{ name: "Vicky Kumar" }],
 };

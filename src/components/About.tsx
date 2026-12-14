@@ -5,6 +5,7 @@ import { PORTFOLIO_DATA } from "@/data/portfolio";
 import {
   CheckCircle2,
   Cpu,
+  GraduationCap,
   Layers,
   MapPin,
   Shield,
@@ -13,7 +14,7 @@ import {
 } from "lucide-react";
 
 export default function About() {
-  const { about, personal } = PORTFOLIO_DATA;
+  const { about, personal, education } = PORTFOLIO_DATA;
 
   const principleIcons = [
     <Zap key="zap" className="w-5 h-5 text-cyan-400" />,
@@ -50,17 +51,45 @@ export default function About() {
             <div className="pt-4 flex flex-wrap gap-3">
               <div className="flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-slate-900 border border-slate-800 text-slate-300 text-xs sm:text-sm font-mono">
                 <MapPin className="w-4 h-4 text-cyan-400" />
-                <span>{personal.location}</span>
+                <span>{personal.location} ({personal.availability})</span>
               </div>
               <div className="flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-slate-900 border border-slate-800 text-slate-300 text-xs sm:text-sm font-mono">
                 <Shield className="w-4 h-4 text-emerald-400" />
-                <span>Clean Architecture / SOLID</span>
+                <span>FinTech, Gaming &amp; E-Commerce</span>
               </div>
               <div className="flex items-center gap-2 px-3.5 py-1.5 rounded-lg bg-slate-900 border border-slate-800 text-slate-300 text-xs sm:text-sm font-mono">
                 <CheckCircle2 className="w-4 h-4 text-indigo-400" />
-                <span>Production RCA & Zero-Downtime</span>
+                <span>99.9% Uptime &amp; Zero-Downtime</span>
               </div>
             </div>
+
+            {education && education.length > 0 && (
+              <div className="pt-2">
+                <div className="glass-panel rounded-xl p-5 border border-slate-800/80 bg-slate-900/50">
+                  <div className="flex items-start gap-3">
+                    <div className="p-2 rounded-lg bg-slate-800/80 border border-slate-700/60 shrink-0 mt-0.5">
+                      <GraduationCap className="w-5 h-5 text-cyan-400" />
+                    </div>
+                    <div>
+                      <span className="text-[11px] font-mono uppercase tracking-wider text-cyan-400 block mb-1">
+                        Education
+                      </span>
+                      {education.map((edu, idx) => (
+                        <div key={idx}>
+                          <h3 className="font-semibold text-white text-sm sm:text-base">
+                            {edu.degree}
+                          </h3>
+                          <p className="text-slate-400 text-xs sm:text-sm mt-0.5">
+                            {edu.institution}, {edu.location} •{" "}
+                            <span className="text-slate-300 font-mono">{edu.graduationYear}</span>
+                          </p>
+                        </div>
+                      ))}
+                    </div>
+                  </div>
+                </div>
+              </div>
+            )}
           </div>
 
           <div className="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-4">

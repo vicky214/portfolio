@@ -34,9 +34,9 @@ export default function Hero() {
             className="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-slate-900/80 border border-cyan-500/30 text-cyan-300 text-xs sm:text-sm font-medium shadow-inner shadow-cyan-500/10 mb-6"
           >
             <Sparkles className="w-4 h-4 text-cyan-400" />
-            <span>Senior Software Engineer & Team Lead</span>
+            <span>{personal.title}</span>
             <span className="w-1.5 h-1.5 rounded-full bg-cyan-400" />
-            <span className="text-slate-400 font-mono">5+ Years Exp</span>
+            <span className="text-slate-400 font-mono">{personal.experienceYears} • {personal.availability}</span>
           </motion.div>
 
           <motion.h1
@@ -81,7 +81,7 @@ export default function Hero() {
               className="inline-flex items-center gap-2 px-6 py-3.5 rounded-xl font-semibold text-sm text-slate-200 bg-slate-900/80 border border-slate-700/80 hover:border-cyan-500/40 hover:text-white transition-all hover:scale-[1.02] active:scale-[0.98]"
             >
               <Zap className="w-4 h-4 text-cyan-400" />
-              <span>50k CCU Architecture Study</span>
+              <span>20k+ CCU Architecture Study</span>
             </a>
 
             <div className="flex items-center gap-2 sm:ml-2">

@@ -34,7 +34,7 @@ export default function SystemDesignCaseStudy() {
             <span>High-Level Architecture Breakdown</span>
           </div>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight leading-tight">
-            Case Study: Scaling from 2k to 50k+ Concurrent Users
+            {caseStudy.title}
           </h2>
           <p className="text-slate-400 text-base sm:text-lg mt-4 leading-relaxed">
             {caseStudy.subtitle}

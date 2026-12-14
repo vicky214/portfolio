@@ -80,12 +80,27 @@ export default function Experience() {
                 </p>
 
                 <ul className="space-y-3 mb-6">
-                  {exp.bullets.map((bullet, i) => (
-                    <li key={i} className="flex items-start gap-3 text-slate-300 text-sm sm:text-base leading-relaxed">
-                      <ChevronRight className="w-4 h-4 text-cyan-400 mt-1 shrink-0" />
-                      <span>{bullet}</span>
-                    </li>
-                  ))}
+                  {exp.bullets.map((bullet, i) => {
+                    const colonIdx = bullet.indexOf(": ");
+                    const hasPrefix = colonIdx > 0 && colonIdx < 60;
+                    return (
+                      <li key={i} className="flex items-start gap-3 text-slate-300 text-sm sm:text-base leading-relaxed">
+                        <ChevronRight className="w-4 h-4 text-cyan-400 mt-1 shrink-0" />
+                        <span>
+                          {hasPrefix ? (
+                            <>
+                              <strong className="text-white font-semibold">
+                                {bullet.slice(0, colonIdx)}:
+                              </strong>
+                              {bullet.slice(colonIdx + 1)}
+                            </>
+                          ) : (
+                            bullet
+                          )}
+                        </span>
+                      </li>
+                    );
+                  })}
                 </ul>
 
                 <div className="pt-2 flex flex-wrap gap-2">

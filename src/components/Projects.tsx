@@ -16,8 +16,10 @@ export default function Projects() {
 
   const categories = [
     "All",
+    "AI & Cloud",
     "Distributed Systems",
     "FinTech",
+    "Full Stack",
   ];
 
   const filteredProjects =
@@ -38,10 +40,10 @@ export default function Projects() {
               <span>Production Systems Architecture</span>
             </div>
             <h2 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-white tracking-tight leading-tight">
-              Featured Distributed Systems &amp; Engineering Projects
+              Featured AI, Distributed Systems &amp; Engineering Projects
             </h2>
             <p className="text-slate-400 text-base sm:text-lg mt-4 leading-relaxed">
-              Standalone, production-grade architectures engineered to solve real senior-level failure modes: high-concurrency race conditions, duplicate financial debits, cascading outages, and worker crash recoveries.
+              Personal AI platforms and production-grade distributed architectures engineered for multi-agent orchestration, RAG semantic search, high-concurrency race prevention, and fault-tolerant FinTech pipelines.
             </p>
           </div>
 
@@ -157,10 +159,12 @@ export default function Projects() {
                         href={project.githubUrl}
                         target="_blank"
                         rel="noreferrer"
-                        className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-xs font-semibold text-slate-200 bg-slate-800/80 hover:bg-slate-700/80 border border-slate-700 transition-colors"
+                        className={`${
+                          project.liveUrl ? "" : "flex-1"
+                        } inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-xs font-semibold text-slate-200 bg-slate-800/80 hover:bg-slate-700/80 border border-slate-700 transition-colors`}
                       >
                         <GithubIcon className="w-3.5 h-3.5" />
-                        <span>Source</span>
+                        <span>View on GitHub</span>
                       </a>
                     )}
                   </div>

@@ -25,7 +25,7 @@ export default function Footer() {
                 {personal.name}
               </span>
               <p className="text-xs text-slate-500 font-mono">
-                Senior Software Engineer & Distributed Architect
+                {personal.title} ({personal.experienceYears})
               </p>
             </div>
           </div>
@@ -45,9 +45,6 @@ export default function Footer() {
             </a>
             <a href="#skills" className="hover:text-cyan-400 transition-colors">
               Skills
-            </a>
-            <a href="#contact" className="hover:text-cyan-400 transition-colors">
-              Contact
             </a>
           </div>
 

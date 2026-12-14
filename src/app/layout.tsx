@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://vickykumar-mu.vercel.app"),
   title: "Vicky Kumar | Senior Software Engineer & Team Lead (6+ Years)",
   description:
     "Senior Software Engineer & Team Lead with 6+ years of experience architecting distributed systems, scaling real-time platforms (20k+ CCU), leading FinTech microservices pods, and building AI/RAG workflows.",

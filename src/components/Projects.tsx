@@ -96,7 +96,18 @@ export default function Projects() {
                   </div>
 
                   <h3 className="text-2xl font-bold text-white group-hover:text-cyan-300 transition-colors tracking-tight">
-                    {project.title}
+                    {project.githubUrl ? (
+                      <a
+                        href={project.githubUrl}
+                        target="_blank"
+                        rel="noreferrer"
+                        className="hover:underline decoration-cyan-400/50 underline-offset-4"
+                      >
+                        {project.title}
+                      </a>
+                    ) : (
+                      project.title
+                    )}
                   </h3>
                   <p className="text-sm font-medium text-slate-400 mt-1 mb-4">
                     {project.tagline}
@@ -164,7 +175,8 @@ export default function Projects() {
                         } inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-xs font-semibold text-slate-200 bg-slate-800/80 hover:bg-slate-700/80 border border-slate-700 transition-colors`}
                       >
                         <GithubIcon className="w-3.5 h-3.5" />
-                        <span>View on GitHub</span>
+                        <span>View Project Code</span>
+                        <ExternalLink className="w-3.5 h-3.5 text-slate-400" />
                       </a>
                     )}
                   </div>

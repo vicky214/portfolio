@@ -1,12 +1,15 @@
 "use client";
 
 import React, { useState, useEffect } from "react";
+import Link from "next/link";
+import { usePathname } from "next/navigation";
 import { PORTFOLIO_DATA } from "@/data/portfolio";
-import { Menu, X, ArrowUpRight, Terminal } from "lucide-react";
+import { Menu, X, Terminal } from "lucide-react";
 
 export default function Navbar() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const pathname = usePathname();
 
   useEffect(() => {
     const handleScroll = () => {
@@ -17,11 +20,12 @@ export default function Navbar() {
   }, []);
 
   const navLinks = [
-    { label: "About", href: "#about" },
-    { label: "Experience", href: "#experience" },
-    { label: "Projects", href: "#projects" },
-    { label: "Case Study", href: "#case-study" },
-    { label: "Skills", href: "#skills" },
+    { label: "About", href: "/#about" },
+    { label: "Experience", href: "/#experience" },
+    { label: "Projects", href: "/#projects" },
+    { label: "Case Study", href: "/#case-study" },
+    { label: "Skills", href: "/#skills" },
+    { label: "Contact", href: "/contact" },
   ];
 
   return (
@@ -34,9 +38,8 @@ export default function Navbar() {
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between">
-
-          <a
-            href="#"
+          <Link
+            href="/"
             className="flex items-center gap-2.5 group cursor-pointer"
           >
             <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-cyan-500/20 via-indigo-500/20 to-purple-500/20 border border-cyan-500/30 flex items-center justify-center text-cyan-400 group-hover:border-cyan-400 transition-colors">
@@ -51,18 +54,25 @@ export default function Navbar() {
                 Senior Eng &amp; Team Lead
               </span>
             </div>
-          </a>
+          </Link>
 
           <nav className="hidden md:flex items-center gap-1 lg:gap-2 px-3 py-1.5 rounded-full bg-slate-900/60 border border-slate-800/80 backdrop-blur-md">
-            {navLinks.map((link) => (
-              <a
-                key={link.label}
-                href={link.href}
-                className="px-3.5 py-1.5 text-xs lg:text-sm font-medium text-slate-300 hover:text-white hover:bg-slate-800/60 rounded-full transition-all"
-              >
-                {link.label}
-              </a>
-            ))}
+            {navLinks.map((link) => {
+              const isActive = link.href === "/contact" && pathname === "/contact";
+              return (
+                <Link
+                  key={link.label}
+                  href={link.href}
+                  className={`px-3.5 py-1.5 text-xs lg:text-sm font-medium rounded-full transition-all ${
+                    isActive
+                      ? "bg-slate-800 text-cyan-300"
+                      : "text-slate-300 hover:text-white hover:bg-slate-800/60"
+                  }`}
+                >
+                  {link.label}
+                </Link>
+              );
+            })}
           </nav>
 
           <div className="hidden lg:flex items-center gap-4">
@@ -70,14 +80,6 @@ export default function Navbar() {
               <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
               <span>Immediate Joiner • Lead Roles</span>
             </div>
-
-            <a
-              href={`mailto:${PORTFOLIO_DATA.personal.email}`}
-              className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-semibold uppercase tracking-wider text-black bg-gradient-to-r from-cyan-400 to-indigo-400 hover:from-cyan-300 hover:to-indigo-300 rounded-lg shadow-sm hover:shadow-cyan-500/25 transition-all"
-            >
-              <span>Connect</span>
-              <ArrowUpRight className="w-3.5 h-3.5" />
-            </a>
           </div>
 
           <div className="flex md:hidden items-center gap-2">
@@ -96,28 +98,25 @@ export default function Navbar() {
         <div className="md:hidden border-b border-slate-800 bg-[#0c1220]/95 backdrop-blur-xl px-4 pt-4 pb-6 space-y-3">
           <div className="flex items-center gap-2 px-3 py-1.5 rounded-lg bg-emerald-950/40 border border-emerald-500/30 text-emerald-400 text-xs font-mono mb-2">
             <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-            <span>Available for Lead Roles</span>
+            <span>Immediate Joiner • Lead Roles</span>
           </div>
-          {navLinks.map((link) => (
-            <a
-              key={link.label}
-              href={link.href}
-              onClick={() => setMobileMenuOpen(false)}
-              className="block px-3 py-2 text-base font-medium text-slate-300 hover:text-cyan-400 hover:bg-slate-800/40 rounded-lg transition-colors"
-            >
-              {link.label}
-            </a>
-          ))}
-          <div className="pt-2">
-            <a
-              href={`mailto:${PORTFOLIO_DATA.personal.email}`}
-              onClick={() => setMobileMenuOpen(false)}
-              className="w-full flex items-center justify-center gap-1.5 px-4 py-2.5 text-sm font-semibold text-black bg-gradient-to-r from-cyan-400 to-indigo-400 rounded-lg"
-            >
-              <span>Get in Touch</span>
-              <ArrowUpRight className="w-4 h-4" />
-            </a>
-          </div>
+          {navLinks.map((link) => {
+            const isActive = link.href === "/contact" && pathname === "/contact";
+            return (
+              <Link
+                key={link.label}
+                href={link.href}
+                onClick={() => setMobileMenuOpen(false)}
+                className={`block px-3 py-2 text-base font-medium rounded-lg transition-colors ${
+                  isActive
+                    ? "text-cyan-400 bg-slate-800/60"
+                    : "text-slate-300 hover:text-cyan-400 hover:bg-slate-800/40"
+                }`}
+              >
+                {link.label}
+              </Link>
+            );
+          })}
         </div>
       )}
     </header>

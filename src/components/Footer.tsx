@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import Link from "next/link";
 import { PORTFOLIO_DATA } from "@/data/portfolio";
 import { ArrowUp, Terminal } from "lucide-react";
 
@@ -31,21 +32,24 @@ export default function Footer() {
           </div>
 
           <div className="flex flex-wrap items-center justify-center gap-6 text-xs text-slate-400 font-medium">
-            <a href="#about" className="hover:text-cyan-400 transition-colors">
+            <Link href="/#about" className="hover:text-cyan-400 transition-colors">
               About
-            </a>
-            <a href="#experience" className="hover:text-cyan-400 transition-colors">
+            </Link>
+            <Link href="/#experience" className="hover:text-cyan-400 transition-colors">
               Experience
-            </a>
-            <a href="#projects" className="hover:text-cyan-400 transition-colors">
+            </Link>
+            <Link href="/#projects" className="hover:text-cyan-400 transition-colors">
               Projects
-            </a>
-            <a href="#case-study" className="hover:text-cyan-400 transition-colors">
+            </Link>
+            <Link href="/#case-study" className="hover:text-cyan-400 transition-colors">
               Case Study
-            </a>
-            <a href="#skills" className="hover:text-cyan-400 transition-colors">
+            </Link>
+            <Link href="/#skills" className="hover:text-cyan-400 transition-colors">
               Skills
-            </a>
+            </Link>
+            <Link href="/contact" className="hover:text-cyan-400 transition-colors">
+              Contact
+            </Link>
           </div>
 
           <button

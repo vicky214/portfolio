@@ -55,9 +55,10 @@ export const PORTFOLIO_DATA = {
     location: "Gurgaon, Haryana, India",
     phone: "+91-8826055628",
     email: "vicky214kumar@gmail.com",
+    website: "https://vickykumar-mu.vercel.app",
     github: "https://github.com/vicky214",
     linkedin: "https://www.linkedin.com/in/vicky-kumar-01932115a",
-    resumeUrl: "mailto:vicky214kumar@gmail.com",
+    resumeUrl: "/contact",
     heroHeading: "Senior Software Engineer & Team Lead",
     heroSubheading:
       "Senior Software Engineer and Team Lead with 6+ years of experience architecting, scaling, and operating high-throughput, low-latency distributed systems and event-driven microservices across FinTech, Real-Time Gaming, and E-Commerce platforms. Proven track record scaling real-time platforms from 2,000 to 20,000+ concurrent users with zero downtime, leading engineering pods of 6 developers, and cutting database load by 90%.",
@@ -215,7 +216,7 @@ export const PORTFOLIO_DATA = {
         "Dynamic task decomposition and delegation router for autonomous multi-step execution",
         "Redis state coordination paired with Vector DB semantic memory for contextual agent handoffs",
       ],
-      githubUrl: "https://github.com/vicky214",
+      githubUrl: "https://github.com/vicky214?tab=repositories",
       featured: true,
     },
     {
@@ -233,7 +234,7 @@ export const PORTFOLIO_DATA = {
         "LLM-powered extraction of actionable tasks, owners, and key architectural or business decisions",
         "Vector DB embedding store enabling fast semantic RAG querying across historical meeting archives",
       ],
-      githubUrl: "https://github.com/vicky214",
+      githubUrl: "https://github.com/vicky214?tab=repositories",
       featured: true,
     },
     {
@@ -253,7 +254,7 @@ export const PORTFOLIO_DATA = {
         "Live table spectator and move-by-move telemetry replay service for rapid disconnect and dispute diagnosis",
       ],
       liveUrl: "#case-study",
-      githubUrl: "https://github.com/vicky214",
+      githubUrl: "https://github.com/vicky214/realtime_gaming_engine",
       featured: true,
     },
     {
@@ -272,7 +273,7 @@ export const PORTFOLIO_DATA = {
         "Saga Orchestrator and circuit breakers isolating external NBFC partner downtimes with automated rollbacks",
         "Multi-tier Redis caching and MySQL connection pooling cutting servicing API latency by 35% and DB load by 90%",
       ],
-      githubUrl: "https://github.com/vicky214",
+      githubUrl: "https://github.com/vicky214/loan_disbursment",
       featured: true,
     },
     {
@@ -291,7 +292,7 @@ export const PORTFOLIO_DATA = {
         "Multi-tiered quota management enforcing separate limits for Anonymous IPs, Free, Pro, and Enterprise tiers",
         "3-state Circuit Breaker preventing downstream thread pool exhaustion and cascading system crashes",
       ],
-      githubUrl: "https://github.com/vicky214",
+      githubUrl: "https://github.com/vicky214/distributed_rate_limiter",
       featured: true,
     },
     {
@@ -310,7 +311,7 @@ export const PORTFOLIO_DATA = {
         "Full Jitter exponential backoff algorithm spreading retries to eliminate downstream thundering herds",
         "Heartbeat-driven Stalled Job Watchdog and Dead Letter Queue (DLQ) for automatic worker crash recovery",
       ],
-      githubUrl: "https://github.com/vicky214",
+      githubUrl: "https://github.com/vicky214/distributed_task_broker",
       featured: true,
     },
     {
@@ -329,7 +330,7 @@ export const PORTFOLIO_DATA = {
         "Stateless background sweeper worker executing atomic SQL range updates to auto-restore expired holds",
         "Secure B2B Partner API Gateway with HMAC SHA-256 signature verification and distributed Token Bucket rate limiting",
       ],
-      githubUrl: "https://github.com/vicky214",
+      githubUrl: "https://github.com/vicky214/bookmyshow",
       featured: true,
     },
     {
@@ -357,7 +358,7 @@ export const PORTFOLIO_DATA = {
         "Distributed Saga Orchestrator with automated reverse compensation rollbacks upon downstream failures",
         "Transactional Outbox pattern with CDC poller daemon ensuring zero event loss during broker downtime",
       ],
-      githubUrl: "https://github.com/vicky214",
+      githubUrl: "https://github.com/vicky214/distributed_ecommerce",
       featured: true,
     },
   ] as Project[],
